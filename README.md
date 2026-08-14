@@ -8,7 +8,7 @@
 
 ## 🚀 À propos de moi
 
-Étudiant en Ingénieurie Logiciel passionné par la création d'applications web et mobile performantes,résienlientes sécurisées et scalables. Mon objectif est de devenir ingénieur DevOps/DevSecOps en combinant mes compétences en développement full-stack,systemes & réseaux avec une expertise en cloud computing et cybersécurité.
+Étudiant en Ingénieurie Logiciel passionné par la création d'applications web et mobile performantes,résienlientes sécurisées et scalables. Mon objectif est de devenir ingénieur DevOps/DevSecOps en combinant mes compétences en développement full-stack, systemes & réseaux avec une expertise en cloud computing et cybersécurité.
 
 ---
 
