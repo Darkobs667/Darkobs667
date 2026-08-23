@@ -24,23 +24,15 @@
 ### Backend
 ![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/-PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/-Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
 ![Java](https://img.shields.io/badge/-Java-007396?style=for-the-badge&logo=java&logoColor=white)
-![Django](https://img.shields.io/badge/-Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
 
 ### Base de données & Backend as a Service
 ![Supabase](https://img.shields.io/badge/-Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### DevOps & Cloud
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![AWS](https://img.shields.io/badge/-AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+
 
 ### Sécurité
 ![OWASP](https://img.shields.io/badge/-OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)
@@ -63,32 +55,18 @@
 
 ## 🏆 Projets Vedettes
 
-### 🌟 [Nom du Projet 1](lien-github)
-![Stars](https://img.shields.io/github/stars/VOTRE_USERNAME/nom-du-repo?style=social)
-![Forks](https://img.shields.io/github/forks/VOTRE_USERNAME/nom-du-repo?style=social)
+### 🌟 [Systeme de pointage d'une de l'hopital régionale de Ndioum](lien-github)
+![Stars](https://github.com/Darkobs667/Point-system.git)
 
-**Description** : Application web full-stack avec React et Laravel permettant de...
-**Technologies** : `React` `Laravel` `PostgreSQL` `Docker`
 
----
-
-### 🌟 [Nom du Projet 2](lien-github)
-![Stars](https://img.shields.io/github/stars/VOTRE_USERNAME/nom-du-repo?style=social)
-![Forks](https://img.shields.io/github/forks/VOTRE_USERNAME/nom-du-repo?style=social)
-
-**Description** : API REST sécurisée avec Spring Boot intégrant...
-**Technologies** : `Java` `Spring Boot` `JWT` `MySQL`
+**Description** : Application web full-stack avec React +typescript et Laravel +inertiajs pour un monolithe moderne sans necessité de construire une api rest complexe, permettant de gerer les pointages et presences des agents de santé et autres employés, de suivre les retard...
+**Technologies** : React, Laravel, PostgreSQL, Docker, inertiajs
 
 ---
 
-## 🎯 Objectifs Actuels
 
-- 🌱 **J'apprends** : Docker, Kubernetes, Terraform, CI/CD
-- 👯 **Je cherche à collaborer sur** : Projets open source DevOps & DevSecOps
-- 💬 **Demandez-moi à propos de** : Développement Full-Stack, Sécurité applicative, Cloud
-- ⚡ **Fun fact** : La sécurité doit être intégrée dès la conception
 
----
+
 
 ## 📫 Me Contacter
 
