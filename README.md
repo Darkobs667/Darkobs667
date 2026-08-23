@@ -65,7 +65,7 @@
 ---
 
 
-### 🌟 [Systeme de pointage de l'hopital régionale de Ndioum](lien-github)
+### 🌟 [PerfAi Finance](lien-github)
 ![Stars](https://github.com/Elyjo/PerfAI-Finance.git)
 
 
