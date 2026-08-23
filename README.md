@@ -55,7 +55,7 @@
 
 ## 🏆 Projets Vedettes
 
-### 🌟 [Systeme de pointage d'une de l'hopital régionale de Ndioum](lien-github)
+### 🌟 [Systeme de pointage de l'hopital régionale de Ndioum](lien-github)
 ![Stars](https://github.com/Darkobs667/Point-system.git)
 
 
@@ -65,9 +65,31 @@
 ---
 
 
+### 🌟 [Systeme de pointage de l'hopital régionale de Ndioum](lien-github)
+![Stars](https://github.com/Elyjo/PerfAI-Finance.git)
+
+
+**Description** : PerfAI Finance est une solution d'analyse financière et d'aide à la décision basée sur l'IA, conçue pour explorer comment l'intelligence artificielle et les informations basées sur les données peuvent améliorer l'analyse financière et prendre de meilleures décisions.
+
+PerfAI Finance est un produit de l'écosystème PerfAI, une initiative axée sur la création de solutions numériques intelligentes utilisant les technologies modernes, l'analyse de données et l'intelligence artificielle.
+
+La plateforme vise à aider les professionnels en transformant des informations complexes en informations significatives tout en gardant l'expertise humaine au centre du processus décisionnel.
+
+Objectifs principaux : 
+
+Améliorer les processus d'analyse financière ; 
+Fournir des informations plus claires basées sur les données ; 
+Soutenir des décisions plus rapides et plus éclairées ; 
+Augmentez la transparence des flux de travail d’analyse.
+Envoyer des commentaires
+Résultats de traduction disponibles 
+
+---
+
+
 ## 📫 Me Contacter
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/votre-profile)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/k-h-prosper-akakpo-a21898378/)
 [![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:prosperakakpo64@gmail.com)
 
 ---
